@@ -42,7 +42,7 @@ jobs:
           export MCP_DOMAIN="mcp.example.com"
           export UPSTREAM_API_KEY="test-secret-key"
           export MCP_SERVICE_TOKEN="test-mcp-token"
-          sudo -E bash scripts/setup-ai-gateway.sh --domain "$AI_GATEWAY_DOMAIN" --with-mcp --dry-run
+          sudo --preserve-env=AI_GATEWAY_DOMAIN,MCP_DOMAIN,UPSTREAM_API_KEY,MCP_SERVICE_TOKEN bash scripts/setup-ai-gateway.sh --domain "$AI_GATEWAY_DOMAIN" --with-mcp --dry-run
           unset UPSTREAM_API_KEY MCP_SERVICE_TOKEN
 
       - name: Test fail-closed on missing team mode env vars
