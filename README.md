@@ -150,3 +150,9 @@ unset AI_GATEWAY_CLIENT_KEY
 - `knowledge`：架构与选型阅读入口，链接到本仓库操作文档。
 
 依赖版本见 [dependencies.lock.json](dependencies.lock.json)，凭据规则见 [安全边界](docs/security.zh.md)，实测结果见 [Home-Lab 验收](docs/verification/home-lab-2026-10-03.zh.md)。
+
+## License
+
+`LicenseRef-MITNC-1.0`
+
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
